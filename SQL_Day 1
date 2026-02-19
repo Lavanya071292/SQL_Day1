@@ -1,0 +1,25 @@
+1. Create a Database named Employer and Create a Table as Employees
+
+create database Employer;
+use Employer;
+create table Employees(
+   Employee_ID Int Primary key,
+   Name Varchar(25),
+   Age Int,
+   Joining_Date Date, 
+   Department varchar(50),
+   Salary Decimal(10,2) 
+);
+show tables;
+show full tables;
+select * from Employees;
+
+2. Create a Table with constraints applied
+
+create table Emp(
+     Employee_ID Int Primary key,
+     Name varchar(255) Not Null,
+     Age int check (age>=18),
+     Department Int,
+     Salary Decimal(10,2) check (salary >0)
+);
